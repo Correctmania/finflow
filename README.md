@@ -1,12 +1,29 @@
 # FinFlow - Fintech Microservices Platform
 
-A production-style fintech platform built with two microservices for the 1-Week Intern Challenge.
+A production-style fintech platform built as part of the **1-Week Intern Challenge**.
 
-## Services
-- **Account Service** (Django REST) - Port 8000
+## Architecture
+- **Account Service** (Django REST Framework) - Port 8000
 - **Processing Service** (FastAPI) - Port 8001
+- Event-driven architecture using **Kafka**
+- Secure internal communication using **HMAC**
 
-## Quick Start
+## Features Implemented
+
+### Must-Have ✅
+- User registration & JWT Authentication
+- Wallet and Transaction Management
+- Kafka Producer (`transaction.created`)
+- Kafka Consumer in Processing Service
+- HMAC signed internal API calls with timestamp + nonce protection
+- Docker Compose setup with Postgres, Kafka, Zookeeper, MinIO
+- Swagger API documentation
+
+### Nice-to-Have
+- Audit logging ready
+- Structured logging
+
+## How to Run
 
 ```bash
 # 1. Start all services
